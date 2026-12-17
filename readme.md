@@ -108,6 +108,7 @@ Maintained by Raanan Weber, who also maintains Underglass and an HTML-in-Canvas 
 - [PixiJS HTML Laser](https://pixijs-html-in-canvas.vercel.app) - Landing page that shatters and heals over time in PixiJS.
 - [Quest Signal](https://vav-labs.com/case-studies/quest-signal/) - Godot scene with interactive DOM panels as world-space WebGL textures.
 - [Underglass Gallery](https://underglass.dev/) - Gallery of HTML controls presented through WebGPU.
+- [Editable Canvas](https://yaxin9luo.github.io/?lang=en) - Personal website that renders live HTML as WebGL layers visitors can pull apart and paint on.
 
 ## Community
 
